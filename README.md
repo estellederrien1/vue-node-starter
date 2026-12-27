@@ -97,25 +97,6 @@ This 2020 starter aims is to be able to start any web-app, with all ready generi
 
 ![ScreenShot](screenshot-2.png)
 
-## Collabs:
-I am looking for collabs and can give you access to the depot !!
-
-<br /><br />
-## Comin' soon ! ...
-- NEW ! Social network on each user public profiles, allowing all users to share stories, pics etc ...<br />
-- NEW ! Ability to share documents, and getting users comments ( Like in Facebook)<br />
-- Instead of sessions, another version using JWT login, Register Email confirmation.<br />
-- Trello  inspired project management vue.js module, using drag and drop .<br />
-- SOCKET.IO realtime evolutive system + 1 vue component, allowing several cams at the same time eventually <br />
-- Gps positionning lib <br />
-- Drag n drop lib, including a new project allowing users to order files by drag and dropping them ( Saving positions) <br />
-- Node worker-thread ready to go system, allowing slow big data treatments.<br />
-- Node.js Emailing system<br />
-- Anti Flooding by IP System<br />
-- File session store, allowing a better users sessions management<br />
-- Generic reusable Infinite Scrool code<br />
-- Automatic filters generation module, when using a data model ( Like in Java)<br />
-
 <br /><br />
 ## Data science  ...<br />
 - Linear solver lib : https://www.npmjs.com/package/javascript-lp-solver and/or https://github.com/jvail/glpk.js<br />
@@ -126,26 +107,14 @@ I am looking for collabs and can give you access to the depot !!
 - Random forest lib : https://github.com/mljs/random-forest<br />
 - AJAX call some to some python matplot scripts - pictures generators from a FLASK server.<br />
 <br /><br />
-## French : 
-Ce starter est directement mis à jour sur HEROKU quand je commite des mises à jour.<br>
-Le but de ce starter est de pouvoir commencer n'importe quel application Node.js + Vue.js + MongoDb Atlas , avec tous les modèles de données génériques déjà prêts (utilisateurs, messages, middleware, gestion de fichiers, temps réel avec socket.io, calendriers ...), ainsi que des libs de data science déjà prêtes à être utilisées pour réaliser des régressions mathématiques, un petit réseau de neurone,  et des graphiques . <br> Si vous clonez ce dépot, l'app doit normalement fonctionner instantanément chez vous ... Il peut vous donner des idées, bien sur, il existe peut être de meilleures architectures... Mais au moins, celle ci FONCTIONNE<br /><br>
--   <b>CONFIG.JSON</b> On trouve la configuration de l'app dans ce fichier : Connexion à la db, au ftp, à cloudinary ...<br>
--   <b>SERVER.js</b> Il s'agit du serveur node.js: Inclut les paramètres node.js, le chargement du module de gestion des sessions utilisateur et le chargement des services Web CRUDS.<br>
--   <b>\ SRC:</b> C'est ici que vous développez l'application front-end vue.js, c'est fondamentalement l'application VUE.JS FRONT END complète.<br>
--   <b>\ DIST:</b> C'est là que le build apparaît lorsque vous tapez NPM RUN BUILD, c'est l'application compressée et optimisée pour la production par webpack.<br>
--   <b>\ CRUDS:</b> Chaque fichier est un CRUD WEBS SERVICES (créer, lire, mettre à jour, supprimer) un peu comme en java ou en php, sauf que c'est du NODE.JS.<br>
--   <b>\MODELS</b> : On modélise nos objets JSON avec Mongoose dans ce répertoire, on y spécifie les types des variables.  <br>
--   <b>\ APPSYSTEM:</b> Vous y trouverez le service Web d'authentification sur MongoDb Atlas (auth.js) et les fonctions middleware utilisées pour le contrôle des autorisations des services Web (middleware.js)<br>
--   <b>\ TMP:</b> C'est un répertoire obligatoire pour les téléchargements de fichiers sur Héroku.<br>
--   <b>\SRC\App.vue</b> : Dans ce fichier, vous pouvez trouver les CSS Medias queries de l'app qui permettent de régler les styles css pour que cela passe sur tous les matériels .</br>
--   <b>\TESTS</b> : On execute NPM RUN TEST dans ce rep pour tester tous les components de l'app vue.js
+
 
 ## Project setup
 ```
 npm install
 ```
 Clone the depot using smargit, then install the node modules at the root of the app<br>
-Clonez ce dépot avec Smartgit, puis installez les modules nodes , en tapant le code précédent à la racine de l'application.<br>
+
 Create a mongoDbAtlas account, Create a cloudinary account, Create and ftp account, then fill config.json
 
 
@@ -164,9 +133,7 @@ node server.js
 When you want to develop the vue.js application, run these 2 commands in 2 differents windows CMD, at the root of the app.
 <br /> Then, go in your browser to localhost: 8080, and modify the files in the \ SRC directory
 <br /> To modify the BACK END, it is rather in the CRUDS directory<br>
-<br />Quand vous voulez developper l'application vue.js, executez ces 2 commandes dans 2 fenêtres différentes CMD sous windows, à la racine de l'application.
-<br />Ensuite, rendez vous dans votre navigateur à localhost:8080, et modifiez les fichiers dans le répertoire \SRC
-<br />Pour modifier le BACK END, c'est plutôt dans le répertoire CRUDS
+
 
 
 ### Compiles and minifies for production
@@ -174,19 +141,17 @@ When you want to develop the vue.js application, run these 2 commands in 2 diffe
 npm run build
 ```
 When you are satisfied with your development, you generate a BUILD of your vue.js app which is compressed and optimized, it then appears in the \ DIST directory.<br>
-<br />Quand vous êtes satisfait de votre développement, vous générez un BUILD de votre app vue.js qui est compressé et optimisé, il apparait alors dans le répertoire \DIST.
+
 
 ### Run build on port 80
 ```
 npm run start
 ```
 To test your BUILD on port 80, just type localhost: 80 in your browser! In fact, there is only one node server running all the time!<br>
-<br />Pour tester votre BUILD sur le port 80 , tapez juste localhost:80 dans votre navigateur ! En fait, il n'y a qu'un seul serveur node qui tourne en permanence !
 
 
 ### Publishing on HEROKU
 It is so simple and automatic, 1. Clone this depot in your github, 2. Simply go to heroku and go to the deploy tab then manually deploy your app. 3. Don't even sync the \dist directory when commiting, Heroku does it for you !<br>
-<br />C'est tellement simple et automatique, 1. Clonez ce dépôt dans votre github, 2. Allez simplement sur heroku et allez dans l'onglet de déploiement puis déployez manuellement votre application. 3. Même pas besoin de taper NPM RUN BUILD, Heroku le fait automatiquement pour vous. Pour gérer cela, c'est sous l'onglet DEPLOY, c'est trop pratique, tout se fait tout seul, on peut même paramétrer en SYNC automatique dès qu'on fait un commit, l'app se mets à jour toute seule !.
 
 
 
