@@ -1,14 +1,14 @@
 # My Vue.js + Node.js + MongoDb Atlas Full stack starter ! 
--   Blazin' fast 2020 Modern Vue.js + Node.js app starter .<br>
--   Chinese, Hindi, French, English, German, Spanish, Japanese, Russian, Arabic...<br>
--   Easy to understand CRUD(create,read,update,delete) back end files reminding about the Php or Java style.<br>
--   If you're bored writing cruds files, simply query <b>generic_crud.js</b> !
--   Pictures are stored on Cloudinary, Files are FTP stored .<br>
--   Working Mocha Chai unit components testing for Vue.js .<br>
--   This starter is suitable for JS data science, linear regressions, neural networks, Kmeans.. . <br>
--   Git Commits are automatically Heroku synced .<br>
--   Style is switchable to https://www.creative-tim.com/templates/vuejs?page=1 templates
-- Sessions based authentication (No JWT token)
+- 极速的 2020 版现代 Vue.js + Node.js 应用启动模板。
+- 支持多种语言：中文、印地语、法语、英语、德语、西班牙语、日语、俄语、阿拉伯语等。
+- 后端 CRUD（增、删、改、查）文件结构直观易懂，风格类似于 PHP 或 Java 项目。
+- 厌倦了编写重复的 CRUD 代码？直接调用 `generic_crud.js` 即可！
+- 图片存储于 Cloudinary，文件则通过 FTP 存储。
+- 内置基于 Mocha 和 Chai 的 Vue.js 组件单元测试。
+- 该模板适用于 JavaScript 数据科学项目，涵盖线性回归、神经网络、K-means 聚类等应用场景。
+- Git 提交可自动同步至 Heroku。
+- 支持切换使用 https://www.creative-tim.com/templates/vuejs?page=1 提供的模板。
+- 采用基于会话（Session）的身份验证机制（不使用 JWT 令牌）。
 
 
 ## Demos
